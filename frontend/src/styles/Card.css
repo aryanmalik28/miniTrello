@@ -1,0 +1,13 @@
+.card {
+  background-color: #2b2222;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  font-size: 0.875rem;  
+  cursor: grab;
+  width: 100%;                
+}
+
+.card.dragging {
+  opacity: 0.5;
+}

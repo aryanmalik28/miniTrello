@@ -1,0 +1,47 @@
+
+.kanban-new-board input {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.kanban-new-board input::placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+.kanban-new-board input:focus {
+  border-color: #3b82f6; /* blue focus */
+  box-shadow: 0 0 5px rgba(59, 130, 246, 0.4);
+}
+
+.kanban-new-board button {
+  width: 100%;
+  padding: 12px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.kanban-new-board button:hover {
+  background-color: #2563eb;
+}
+
+.lists-container {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  align-items: flex-start;
+  overflow-x: auto;
+  padding: 1rem;
+}
